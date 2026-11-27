@@ -31,6 +31,10 @@ $rows = [
     'PHP version' => PHP_VERSION,
     'SAPI' => PHP_SAPI,
     'Server port' => $_SERVER['SERVER_PORT'] ?? 'unknown',
+    'Host header' => $_SERVER['HTTP_HOST'] ?? 'unknown',
+    'Client address' => $_SERVER['REMOTE_ADDR'] ?? 'unknown',
+    'X-Forwarded-For' => $_SERVER['HTTP_X_FORWARDED_FOR'] ?? 'absent',
+    'X-Forwarded-Proto' => $_SERVER['HTTP_X_FORWARDED_PROTO'] ?? 'absent',
     'Request time' => gmdate('c'),
 ];
 
